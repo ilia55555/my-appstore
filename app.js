@@ -13,8 +13,8 @@ function dl(kind,arr){
 }
 function req(a){
   const r=[];
-  if(a.minAndroid)r.push(`<li>${ico("android")}<span>حداقل نسخه اندروید: <b>${esc(a.minAndroid)}</b></span></li>`);
-  if(a.minWindows)r.push(`<li>${ico("windows")}<span>حداقل ویندوز: <b>${esc(a.minWindows)}</b></span></li>`);
+  if(a.minAndroid)r.push(`<li class="a">${ico("android")}<span>حداقل نسخه اندروید: <b>${esc(a.minAndroid)}</b></span></li>`);
+  if(a.minWindows)r.push(`<li class="w">${ico("windows")}<span>حداقل ویندوز: <b>${esc(a.minWindows)}</b></span></li>`);
   return r.length?`<ul class="req">${r.join("")}</ul>`:"";
 }
 function card(a){

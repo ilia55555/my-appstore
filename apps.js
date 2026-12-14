@@ -40,5 +40,17 @@ window.APPS = [
         { label: "Windows 10/11 (Installer)", url: "https://github.com/ilia55555/secretchat/releases/download/windows-test/SafeStudio-Setup.exe" }
       ]
     }
+  },
+  {
+    name: "Infinite Metronome",
+    description: "مترونوم پیشرفته: نت‌باکس و فیگور، ماشین‌حساب ریتم، پلی‌ریتم، تیونر با دستگاه‌های ایرانی و اطلس گام‌ها، ریتم‌نویس.",
+    icon: "🎵",
+    category: "موسیقی",
+    website: "https://infinitemetronome.site/",
+    downloads: {
+      android: [
+        { label: "Android 7+", url: "https://github.com/infinite-metronome/infinite-metronome/releases/latest/download/InfiniteMetronome.apk" }
+      ]
+    }
   }
 ];

@@ -1,42 +1,58 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="fa" dir="rtl" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>اپ استور من</title>
-<style>
-:root{--bg:#0f1220;--card:#1a1f35;--txt:#e8eaf6;--mut:#9aa0c3;--acc:#6c7cff;--and:#3ddc84;--win:#2b9bf4}
-*{box-sizing:border-box}body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--txt)}
-header{padding:40px 20px 20px;text-align:center}h1{margin:0 0 8px}header p{color:var(--mut);margin:0}
-.bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:10px 20px}
-input,select{background:var(--card);color:var(--txt);border:1px solid #2c3355;border-radius:10px;padding:10px 14px;font:inherit;min-width:220px}
-main{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;padding:20px;max-width:1200px;margin:auto}
-.card{background:var(--card);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px;border:1px solid #262c4a}
-.top{display:flex;gap:14px;align-items:center}.icon{width:60px;height:60px;border-radius:14px;background:#252b4a;display:grid;place-items:center;font-size:32px;overflow:hidden;flex-shrink:0}
-.icon img{width:100%;height:100%;object-fit:cover}.top h2{margin:0;font-size:1.15rem}.cat{color:var(--mut);font-size:.85rem}
-.desc{color:var(--mut);margin:0;line-height:1.7}
-a.btn{display:block;text-align:center;text-decoration:none;color:#fff;padding:10px;border-radius:10px;font-weight:bold}
-.site{background:var(--acc)}.grp{display:flex;flex-direction:column;gap:6px}.grp b{font-size:.9rem}
-.dl{display:flex;flex-wrap:wrap;gap:6px}.dl a{flex:1 1 45%;font-size:.85rem;padding:8px;font-weight:normal}
-.android a{background:var(--and);color:#062}.windows a{background:var(--win)}
-.empty{text-align:center;color:var(--mut);grid-column:1/-1}
-footer{text-align:center;color:var(--mut);padding:30px;font-size:.85rem}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><h1>اپ استور من</h1><p>همه اپ‌هایی که ساخته‌ام، در یک جا</p></header>
-<div class="bar"><input id="q" placeholder="جستجو..."><select id="f"><option value="">همه پلتفرم‌ها</option><option value="android">اندروید</option><option value="windows">ویندوز</option></select></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22a11.4 11.4 0 0 0-9.84 0L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
+  <symbol id="i-windows" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.35 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.35z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></symbol>
+  <symbol id="i-ledger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h5M8 16h3"/><path d="M15 15.5l1.5 1.5 3-3"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 5.5 4.8"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M5 11v9h14v-9M10 20v-5h4v5"/></symbol>
+</svg>
+
+<div class="glow g1"></div><div class="glow g2"></div>
+
+<nav class="nav">
+  <div class="brand"><span class="logo"><svg><use href="#i-store"/></svg></span><b>اپ استور من</b></div>
+  <button id="theme" class="theme-btn" aria-label="تغییر حالت روشن و تاریک">
+    <svg class="sun"><use href="#i-sun"/></svg><svg class="moon"><use href="#i-moon"/></svg>
+  </button>
+</nav>
+
+<header class="hero">
+  <h1>همه اپ‌های من، <span class="grad">در یک جا</span></h1>
+  <p>دانلود مستقیم برای اندروید و ویندوز، همراه با لینک سایت رسمی هر اپ</p>
+  <div class="bar">
+    <label class="search"><svg><use href="#i-search"/></svg><input id="q" placeholder="جستجوی اپ..."></label>
+    <div class="seg" id="f">
+      <button data-v="" class="on">همه</button>
+      <button data-v="android"><svg><use href="#i-android"/></svg>اندروید</button>
+      <button data-v="windows"><svg><use href="#i-windows"/></svg>ویندوز</button>
+    </div>
+  </div>
+</header>
+
 <main id="list"></main>
-<footer>© <span id="y"></span> اپ استور من</footer>
+<footer>© <span id="y"></span> اپ استور من — تمامی حقوق محفوظ است</footer>
+
 <script src="apps.js"></script>
-<script>
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const icon=i=>/^(https?:|\.?\/|[\w-]+\/)/.test(i||"")?`<img src="${esc(i)}" alt="">`:esc(i||"📦");
-function group(cls,title,arr){if(!arr||!arr.length)return"";return `<div class="grp ${cls}"><b>${title}</b><div class="dl">${arr.map(d=>`<a class="btn" href="${esc(d.url)}" download rel="noopener">⬇ ${esc(d.label)}</a>`).join("")}</div></div>`}
-function render(){const q=document.getElementById("q").value.trim().toLowerCase(),f=document.getElementById("f").value;
-const apps=(window.APPS||[]).filter(a=>(!q||(a.name+a.description+(a.category||"")).toLowerCase().includes(q))&&(!f||(a.downloads?.[f]||[]).length));
-document.getElementById("list").innerHTML=apps.length?apps.map(a=>`<div class="card"><div class="top"><div class="icon">${icon(a.icon)}</div><div><h2>${esc(a.name)}</h2><div class="cat">${esc(a.category)}</div></div></div><p class="desc">${esc(a.description)}</p>${a.website?`<a class="btn site" href="${esc(a.website)}" target="_blank" rel="noopener">🌐 ورود به سایت</a>`:""}${group("android","🤖 اندروید",a.downloads?.android)}${group("windows","🪟 ویندوز",a.downloads?.windows)}</div>`).join(""):`<p class="empty">اپی پیدا نشد.</p>`}
-document.getElementById("q").oninput=render;document.getElementById("f").onchange=render;document.getElementById("y").textContent=new Date().getFullYear();render();
-</script>
+<script src="app.js"></script>
 </body>
 </html>

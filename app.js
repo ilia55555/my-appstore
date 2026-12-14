@@ -2,7 +2,8 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ico=(n,c="")=>`<svg class="${c}"><use href="#i-${n}"/></svg>`;
 const isUrl=i=>/^(https?:|\.?\/|[\w-]+\/.+\.\w+$)/.test(i||"");
-const icon=a=>isUrl(a.icon)?`<img src="${esc(a.icon)}" alt="">`:ico(document.getElementById("i-"+a.icon)?a.icon:"spark");
+const sv=n=>ico(document.getElementById("i-"+n)?n:"spark");
+const icon=a=>a.logo?`<img src="${esc(a.logo)}" alt="${esc(a.name)}" onerror="this.parentNode.classList.remove('has-logo');this.outerHTML=this.dataset.f" data-f='${sv(a.icon)}'>`:isUrl(a.icon)?`<img src="${esc(a.icon)}" alt="">`:sv(a.icon);
 let filter="";
 
 function dl(kind,arr){
@@ -19,16 +20,16 @@ function req(a){
 }
 function card(a){
   const f=a.featured;
-  return `<article class="card${f?" featured":""}">
+  return `<article class="card featured"><div class="mainc">
     ${f?`<span class="badge">${ico("spark")}اپ ویژه</span>`:""}
-    <div class="top"><div class="icon">${icon(a)}</div>
+    <div class="top"><div class="icon${a.logo?" has-logo":""}">${icon(a)}</div>
       <div><h2>${esc(a.name)}</h2>${a.tagline?`<p class="tag">${esc(a.tagline)}</p>`:""}<span class="cat">${esc(a.category)}</span></div></div>
     <p class="desc">${esc(a.description)}</p>
-    ${a.sections?`<div class="sections">${a.sections.map(s=>`<div class="sec"><div class="sec-i">${ico(s.icon||"spark")}</div><div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div></div>`).join("")}<p class="unified">${ico("check")}مدیران و کارمندان، همه در یک اپ واحد</p></div>`:""}
+    ${a.sections?`<div class="sections">${a.sections.map(s=>`<div class="sec"><div class="sec-i">${ico(s.icon||"spark")}</div><div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div></div>`).join("")}${a.unified?`<p class="unified">${ico("check")}${esc(a.unified)}</p>`:""}</div>`:""}
     ${a.features?`<ul class="feat">${a.features.map(x=>`<li>${ico("check")}${esc(x)}</li>`).join("")}</ul>`:""}
-    ${req(a)}
+    </div><div class="side">${req(a)}
     ${a.website?`<a class="btn site" href="${esc(a.website)}" target="_blank" rel="noopener">${ico("globe")}<span>ورود به سایت ${esc(a.name)}</span></a>`:""}
-    <div class="dls">${dl("android",a.downloads?.android)}${dl("windows",a.downloads?.windows)}</div>
+    <div class="dls">${dl("android",a.downloads?.android)}${dl("windows",a.downloads?.windows)}</div></div>
   </article>`;
 }
 function render(){

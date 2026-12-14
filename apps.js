@@ -1,46 +1,58 @@
 // ===== لیست اپ‌ها =====
-// featured: true  => کارت بزرگ ویژه
-// minAndroid: حداقل نسخه اندروید (در توضیحات نمایش داده می‌شود)
-// sections: بخش‌های داخلی یک اپ (مثلاً مدیریت و کارمندان) که همه در یک کارت نمایش داده می‌شوند
+// featured: true => کارت بزرگ ویژه | minAndroid / minWindows => حداقل نسخه (در توضیحات نمایش داده می‌شود)
+// sections: بخش‌های داخلی یک اپ که همه در یک کارت نمایش داده می‌شوند
 window.APPS = [
   {
-    name: "اکو حساب",
-    tagline: "سیستم یکپارچه حسابداری و مدیریت کسب‌وکار",
-    description: "مدیریت مالی، فاکتور، انبار، حقوق و دستمزد و گزارش‌گیری لحظه‌ای؛ مدیران و کارمندان همه در یک اپ و یک فضای مشترک.",
+    name: "اکوحساب",
+    tagline: "حسابداری و اقتصاد؛ مدیریت و کارمندان در یک جا",
+    description: "دفتر حسابداری، پروژه و حضور و غیاب، فاکتور و انبار، تقویم و تحلیل اقتصادی. نسخهٔ مدیریت و نسخهٔ کارمندان کنار هم و هماهنگ با یکدیگر.",
     icon: "ledger",
-    category: "حسابداری و مالی",
+    category: "حسابداری",
     featured: true,
-    website: "https://example.com",
-    minAndroid: "8.0 (Oreo)",
-    minWindows: "Windows 10",
-    features: ["داشبورد مدیریت", "پنل کارمندان", "فاکتور و انبار", "حقوق و دستمزد", "گزارش‌های لحظه‌ای", "همگام‌سازی ابری"],
+    website: "https://ecohesab.github.io/ecohesab/",
+    minAndroid: "Android 8.0",
+    minWindows: "Windows 7",
+    features: ["دفتر حسابداری", "پروژه و حضور و غیاب", "فاکتور و انبار", "تقویم", "تحلیل اقتصادی", "شبکهٔ شرکت"],
     sections: [
-      { title: "پنل مدیریت", icon: "crown", text: "کنترل کامل مالی، تعریف کاربران، دسترسی‌ها، گزارش‌های سود و زیان و تأیید اسناد." },
-      { title: "پنل کارمندان", icon: "users", text: "ثبت فاکتور و هزینه، حضور و غیاب، مشاهده فیش حقوقی و وظایف روزانه." }
+      { title: "اکوحساب (مدیریت)", icon: "crown", text: "نسخهٔ اصلی برای مدیر: حسابداری کامل، ساخت کاربر برای کارمندان و کنترل همه‌چیز." },
+      { title: "اکوحساب کارمندان", icon: "users", text: "فقط با اتصال به شبکهٔ شرکت و نام کاربری‌ای که مدیر می‌سازد کار می‌کند." }
     ],
     downloads: {
       android: [
-        { label: "نسخه arm64 (پیشنهادی)", url: "https://example.com/ecohesab-arm64.apk" },
-        { label: "نسخه armv7 (گوشی‌های قدیمی)", url: "https://example.com/ecohesab-armv7.apk" }
+        { label: "مدیریت", url: "https://github.com/ecohesab/ecohesab/releases/latest/download/EcoHesab.apk" },
+        { label: "کارمندان", url: "https://github.com/ecohesab/ecohesab/releases/download/staff-android/EcoHesab-Staff.apk" }
       ],
       windows: [
-        { label: "نصب‌کننده ۶۴ بیتی", url: "https://example.com/ecohesab-setup-x64.exe" },
-        { label: "نسخه پرتابل", url: "https://example.com/ecohesab-portable.zip" }
+        { label: "مدیریت", url: "https://github.com/ecohesab/ecohesab/releases/latest/download/EcoHesab-Setup.exe" },
+        { label: "کارمندان", url: "https://github.com/ecohesab/ecohesab/releases/download/staff-windows/EcoHesab-Employee-Setup.exe" }
       ]
     }
   },
   {
-    name: "نام اپ نمونه",
-    tagline: "شعار کوتاه اپ",
-    description: "توضیح کوتاه درباره اپ.",
-    icon: "spark",
-    category: "ابزار",
-    website: "https://example.com",
-    minAndroid: "7.0 (Nougat)",
+    name: "Safe Studio",
+    tagline: "امنیت و انتقال فایل",
+    description: "رمزنگاری متن و فایل، مدیریت فایل امن، انتقال سریع و رمزدار فایل (FastLink، QR) و اتصال به سرورهای FTP/SFTP/SMB.",
+    icon: "shield",
+    category: "امنیت",
     minWindows: "Windows 10",
     downloads: {
-      android: [{ label: "دانلود APK", url: "https://example.com/app.apk" }],
-      windows: [{ label: "نصب‌کننده ویندوز", url: "https://example.com/app-setup.exe" }]
+      windows: [
+        { label: "نصب‌کننده ویندوز", url: "https://github.com/ilia55555/secretchat/releases/download/windows-test/SafeStudio-Setup.exe" }
+      ]
+    }
+  },
+  {
+    name: "Infinite Metronome",
+    tagline: "مترونوم پیشرفته",
+    description: "نت‌باکس و فیگور، ماشین‌حساب ریتم، پلی‌ریتم، تیونر با دستگاه‌های ایرانی و اطلس گام‌ها، ریتم‌نویس.",
+    icon: "music",
+    category: "موسیقی",
+    website: "https://infinitemetronome.site/",
+    minAndroid: "Android 7.0",
+    downloads: {
+      android: [
+        { label: "دانلود APK", url: "https://github.com/infinite-metronome/infinite-metronome/releases/latest/download/InfiniteMetronome.apk" }
+      ]
     }
   }
 ];

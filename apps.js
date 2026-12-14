@@ -29,5 +29,16 @@ window.APPS = [
         { label: "Windows 7+ (Installer)", url: "https://github.com/ecohesab/ecohesab/releases/download/staff-windows/EcoHesab-Employee-Setup.exe" }
       ]
     }
+  },
+  {
+    name: "Safe Studio",
+    description: "رمزنگاری متن و فایل، مدیریت فایل امن، انتقال سریع و رمزدار فایل (FastLink، QR) و اتصال به سرورهای FTP/SFTP/SMB.",
+    icon: "🛡️",
+    category: "امنیت",
+    downloads: {
+      windows: [
+        { label: "Windows 10/11 (Installer)", url: "https://github.com/ilia55555/secretchat/releases/download/windows-test/SafeStudio-Setup.exe" }
+      ]
+    }
   }
 ];

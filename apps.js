@@ -1,19 +1,32 @@
 // لیست اپ‌ها را اینجا ویرایش کنید. برای هر اپ: نام، توضیح، آیکون (ایموجی یا آدرس تصویر)، لینک سایت و لینک‌های دانلود.
 window.APPS = [
   {
-    name: "نام اپ نمونه",
-    description: "توضیح کوتاه درباره اپ.",
-    icon: "📱",
-    category: "ابزار",
-    website: "https://example.com",
+    name: "اکوحساب",
+    description: "حسابداری و اقتصاد: دفتر حسابداری، پروژه و حضور و غیاب، فاکتور و انبار، تقویم و تحلیل اقتصادی.",
+    icon: "📒",
+    category: "حسابداری",
+    website: "https://ecohesab.github.io/ecohesab/",
     downloads: {
       android: [
-        { label: "Android 8+ (arm64)", url: "https://example.com/app-arm64.apk" },
-        { label: "Android 5+ (armv7)", url: "https://example.com/app-armv7.apk" }
+        { label: "Android 8+", url: "https://github.com/ecohesab/ecohesab/releases/latest/download/EcoHesab.apk" }
       ],
       windows: [
-        { label: "Windows 64-bit (Installer)", url: "https://example.com/app-setup-x64.exe" },
-        { label: "Windows Portable", url: "https://example.com/app-portable.zip" }
+        { label: "Windows 7+ (Installer)", url: "https://github.com/ecohesab/ecohesab/releases/latest/download/EcoHesab-Setup.exe" }
+      ]
+    }
+  },
+  {
+    name: "اکوحساب کارمندان",
+    description: "نسخهٔ کارمندان اکوحساب: فقط با اتصال به شبکهٔ شرکت و نام کاربری‌ای که مدیر می‌سازد کار می‌کند.",
+    icon: "👥",
+    category: "حسابداری",
+    website: "https://ecohesab.github.io/ecohesab/#staff",
+    downloads: {
+      android: [
+        { label: "Android 8+", url: "https://github.com/ecohesab/ecohesab/releases/download/staff-android/EcoHesab-Staff.apk" }
+      ],
+      windows: [
+        { label: "Windows 7+ (Installer)", url: "https://github.com/ecohesab/ecohesab/releases/download/staff-windows/EcoHesab-Employee-Setup.exe" }
       ]
     }
   }
